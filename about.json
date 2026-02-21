@@ -1,0 +1,16 @@
+{
+    "name": "discourse-hello-world",
+    "component": false,
+    "authors": "Developer",
+    "about_url": "https://github.com/example/discourse-hello-world",
+    "license_url": "https://github.com/example/discourse-hello-world/blob/main/LICENSE",
+    "contact_url": "mailto:hello@example.com",
+    "contact_emails": [
+        "hello@example.com"
+    ],
+    "description": {
+        "en": "A basic Hello World plugin boilerplate for Discourse",
+        "ru": "Базовый плагин-болванка Hello World для Discourse"
+    },
+    "version": "0.1.0"
+}
